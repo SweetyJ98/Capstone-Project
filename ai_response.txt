@@ -1,0 +1,6 @@
+Weekly delinquency alert
+- 4,708 of 176,075 open loans are on the watchlist, with $86,340,000 at risk; the delinquency rate is 3.19%.
+- 3,174 loans are Late (31-120 days), holding $52,846,975, or 61% of the amount at risk. Another 1,473 Current loans ($32,138,350) are flagged as grade E-G with PTI above 15%.
+- Grade E has the most exposure ($29,018,325 across 1,407 loans). CA ($11,524,525), NY ($7,611,875), TX ($7,363,000) and FL ($6,673,900) lead the states.
+Recommended action: contact the Late (31-120 days) borrowers first, starting with CA and NY, then begin early outreach to the Current grade E-G, high-PTI group.
+Check first: $52,846,975 (Late 31-120 exposure).
