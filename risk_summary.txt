@@ -1,0 +1,109 @@
+RISK WATCHLIST SUMMARY  |  generated 2026-12-25
+======================================================================
+Loans in file: 270,299 | open loans: 176,075 | delinquent (open, not Current): 5,614 (3.19% delinquency rate)
+Watchlist loans: 4,708 | total amount at risk: $86,340,000
+Rule: Late (31-120 days) OR (grade E/F/G AND PTI > 15%), open loans only
+Data note: 16 watchlist loans have PTI above 100% (annual income below 12x the installment), so their reported income should be verified.
+
+BY STATUS
+                    loans amount_at_risk
+loan_status                             
+Late (31-120 days)   3174    $52,846,975
+Current              1473    $32,138,350
+In Grace Period        45     $1,035,600
+Late (16-30 days)      16       $319,075
+
+BY GRADE
+       loans amount_at_risk
+grade                      
+A        175     $2,714,525
+B        651     $9,833,850
+C       1033    $16,778,000
+D        799    $13,810,000
+E       1407    $29,018,325
+F        473    $10,429,100
+G        170     $3,756,200
+
+BY STATE (top 15 by amount at risk)
+       loans amount_at_risk
+state                      
+CA       627    $11,524,525
+NY       436     $7,611,875
+TX       393     $7,363,000
+FL       383     $6,673,900
+NJ       161     $3,174,500
+IL       166     $3,098,350
+GA       140     $2,787,300
+OH       133     $2,619,225
+NC       154     $2,572,150
+PA       148     $2,529,525
+VA       117     $2,329,200
+MI       115     $1,993,950
+MD       105     $1,976,025
+AZ       109     $1,957,225
+MA       111     $1,912,875
+
+BY STATE (all states, CSV)
+state,loans,amount_at_risk
+CA,627,11524525
+NY,436,7611875
+TX,393,7363000
+FL,383,6673900
+NJ,161,3174500
+IL,166,3098350
+GA,140,2787300
+OH,133,2619225
+NC,154,2572150
+PA,148,2529525
+VA,117,2329200
+MI,115,1993950
+MD,105,1976025
+AZ,109,1957225
+MA,111,1912875
+CO,86,1708275
+IN,91,1674400
+WA,88,1569875
+NV,80,1489775
+MN,79,1472475
+TN,77,1376400
+MO,78,1350625
+CT,65,1246000
+WI,66,1167200
+LA,58,1144475
+AL,67,1143925
+SC,60,1116125
+OR,50,1059525
+OK,54,1017275
+AR,51,887125
+KS,43,800550
+KY,38,676925
+MS,33,577625
+NM,26,541000
+HI,25,527675
+UT,21,404850
+RI,22,369775
+AK,13,362750
+NE,19,349900
+MT,12,287800
+SD,16,282350
+ND,14,270125
+ME,13,247900
+WV,13,227000
+WY,10,198450
+ID,14,186900
+NH,11,169500
+DE,6,110600
+DC,4,105000
+VT,7,96225
+
+LLM PROMPT (copy everything between the lines)
+----------------------------------------------------------------------
+You are a loan-operations analyst at a US consumer lender. Write a weekly delinquency alert for loan officers (max 120 words, plain English: 3 bullet points, one recommended action, then the one number to check first).
+Use ONLY the numbers below; do not invent figures or causes. Definitions: watchlist = open loans that are Late (31-120 days), or grade E/F/G with payment-to-income above 15%; amount at risk = funded amount of those loans.
+- Open loans: 176,075; delinquency rate (delinquent / open): 3.19%
+- Watchlist: 4,708 loans, $86,340,000 at risk
+- By status: Late (31-120 days): 3,174 loans, $52,846,975; Current: 1,473 loans, $32,138,350; In Grace Period: 45 loans, $1,035,600; Late (16-30 days): 16 loans, $319,075
+- By grade: A: 175 loans, $2,714,525; B: 651 loans, $9,833,850; C: 1,033 loans, $16,778,000; D: 799 loans, $13,810,000; E: 1,407 loans, $29,018,325; F: 473 loans, $10,429,100; G: 170 loans, $3,756,200
+- Top 5 states by amount at risk: CA: 627 loans, $11,524,525; NY: 436 loans, $7,611,875; TX: 393 loans, $7,363,000; FL: 383 loans, $6,673,900; NJ: 161 loans, $3,174,500
+Do not mention customer names or IDs.
+----------------------------------------------------------------------
